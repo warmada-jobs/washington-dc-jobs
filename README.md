@@ -1,10 +1,10 @@
 # Washington, DC Jobs
 
-Open roles in Washington, DC: 52 roles at 29 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=washington-dc).** Last updated 2026-11-27.
+Open roles in Washington, DC: 50 roles at 28 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=washington-dc).** Last updated 2026-11-28.
 
-All 52 are listed below. Browse the newest on [warmada.com/jobs/washington-dc](https://warmada.com/jobs/washington-dc?utm_source=github&utm_medium=list&utm_campaign=washington-dc).
+All 50 are listed below. Browse the newest on [warmada.com/jobs/washington-dc](https://warmada.com/jobs/washington-dc?utm_source=github&utm_medium=list&utm_campaign=washington-dc).
 
-**By role:** Software Engineering (9) · Sales (7) · Operations (2) · HR & Recruiting (1) · Legal & Compliance (2) · Other (31)
+**By role:** Software Engineering (9) · Sales (7) · Operations (2) · HR & Recruiting (1) · Other (31)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when its posting names Washington, DC. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -49,17 +49,11 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Helsing](https://warmada.com/companies/helsing?utm_source=github&utm_medium=list&utm_campaign=washington-dc) | People Operations Associate (Onboarding and Data) | Washington, DC | Nov 23 | [Apply](https://helsing.ai/jobs/5043812101?gh_jid=5043812101) · [Find the hiring manager](https://warmada.com/job/helsing-people-operations-associate-onboarding-and-data-df6f9f0c-c712-42f9-b1e8-a8ae90e1821a?utm_source=github&utm_medium=list&utm_campaign=washington-dc) |
 
-## Legal & Compliance (2)
-
-| Company | Role | Location | Posted | Links |
-| --- | --- | --- | --- | --- |
-| [Robinhood](https://warmada.com/companies/robinhood?utm_source=github&utm_medium=list&utm_campaign=washington-dc) | Director and Associate General Counsel, Banking and Credit Cards | Menlo Park, CA; New York, NY; Washington, DC | Nov 14 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8379461?t=gh_src=&gh_jid=8379461) · [Find the hiring manager](https://warmada.com/job/robinhood-director-and-associate-general-counsel-banking-and-credit-cards-8788bb1f-575a-4912-bbcb-f1945488e073?utm_source=github&utm_medium=list&utm_campaign=washington-dc) |
-| [Hadrian Automation](https://warmada.com/companies/hadrian-automation?utm_source=github&utm_medium=list&utm_campaign=washington-dc) | Contracts Manager | Washington, DC | Nov 13 | [Apply](https://jobs.ashbyhq.com/hadrian-automation/d98ff7e9-166c-44d3-addb-e4ea5f19c060) · [Find the hiring manager](https://warmada.com/job/hadrian-automation-contracts-manager-b0e26567-ff40-4836-9aec-4dbbee4fcc8a?utm_source=github&utm_medium=list&utm_campaign=washington-dc) |
-
 ## Other (31)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Mejuri](https://warmada.com/companies/mejuri?utm_source=github&utm_medium=list&utm_campaign=washington-dc) | Assistant Store Manager | M Street, Washington DC | Nov 27 | [Apply](https://job-boards.greenhouse.io/mejuri/jobs/4732509006) · [Find the hiring manager](https://warmada.com/job/mejuri-assistant-store-manager-c4702d56-e04e-4097-ab4f-fa14ac12ca79?utm_source=github&utm_medium=list&utm_campaign=washington-dc) |
 | [Waymo](https://warmada.com/companies/waymo?utm_source=github&utm_medium=list&utm_campaign=washington-dc) | Rapid Deploy Specialist, AMER East | New York City, NY, USA; Washington, D.C. | Nov 25 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8350109) · [Find the hiring manager](https://warmada.com/job/waymo-rapid-deploy-specialist-amer-east-a65a8c93-094b-4ba2-a011-25484d141e50?utm_source=github&utm_medium=list&utm_campaign=washington-dc) |
 | [MetroStar](https://warmada.com/companies/metrostar?utm_source=github&utm_medium=list&utm_campaign=washington-dc) | Sr. Azure Cloud Architect I | Washington, DC | Nov 25 | [Apply](https://metrostar.com/job-post/?gh_jid=8196313003) · [Find the hiring manager](https://warmada.com/job/metrostar-sr-azure-cloud-architect-i-e526247c-1fca-4cac-a25e-5d18aa3c48c1?utm_source=github&utm_medium=list&utm_campaign=washington-dc) |
 | FAR.AI | Governance Lead (Frontier Safety) | Washington, DC | Nov 25 | [Apply](https://jobs.ashbyhq.com/far.ai/e003adfd-3208-4f07-b58b-c36a0f709de6) · [Find the hiring manager](https://warmada.com/job/far-ai-governance-lead-frontier-safety-c741b2ca-0ec1-459c-b107-c0defe43457d?utm_source=github&utm_medium=list&utm_campaign=washington-dc) |
@@ -90,4 +84,3 @@ A bad listing? Email hello@warmada.com with the link.
 | Emerald AI | Policy Grants Manager | Washington D.C. | Nov 17 | [Apply](https://jobs.ashbyhq.com/emerald-ai/c3b34bfa-71ac-4d07-8680-8cb8336955a5) · [Find the hiring manager](https://warmada.com/job/emerald-ai-policy-grants-manager-170d35a3-3aa9-414e-a9bd-bec2e23ad01f?utm_source=github&utm_medium=list&utm_campaign=washington-dc) |
 | [DLR Group](https://warmada.com/companies/dlr-group?utm_source=github&utm_medium=list&utm_campaign=washington-dc) | Mechanical Design Leader - Mission Critical | Austin, Texas, United States; Chicago, Illinois, United States; Cleveland, Ohio, United States; Dallas, Texas, United States; Denver, Colorado, United States; Houston, Texas, United States; Los Angeles, California, United States; Minneapolis, Minnesota, United States; Orlando, Florida, United States; Overland Park, Kansas, United States; Phoenix, Arizona, United States; Portland, Oregon, United States; San Diego, California, United States; San Francisco, California, United States; Seattle, Washington, United States; Washington, D.C. | Nov 16 | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5483215008) · [Find the hiring manager](https://warmada.com/job/dlr-group-mechanical-design-leader-mission-critical-44ab3efd-49c8-4a7d-a919-30f44767e78d?utm_source=github&utm_medium=list&utm_campaign=washington-dc) |
 | Rocket Money | Social Producer | New York, NY, Washington D.C., San Francisco, CA, Detroit, MI. | Nov 16 | [Apply](https://job-boards.greenhouse.io/truebill/jobs/8205401003) · [Find the hiring manager](https://warmada.com/job/rocket-money-social-producer-7a93fa5e-bc34-4e0d-a11f-e6c03bd676b7?utm_source=github&utm_medium=list&utm_campaign=washington-dc) |
-| [Hadrian Automation](https://warmada.com/companies/hadrian-automation?utm_source=github&utm_medium=list&utm_campaign=washington-dc) | Director, Government Contracts | Washington, DC | Nov 13 | [Apply](https://jobs.ashbyhq.com/hadrian-automation/8121c209-5ffe-406c-bf36-dbfc9ca9dd37) · [Find the hiring manager](https://warmada.com/job/hadrian-automation-director-government-contracts-c0625a78-d120-4738-8078-13b5d057ddbf?utm_source=github&utm_medium=list&utm_campaign=washington-dc) |
